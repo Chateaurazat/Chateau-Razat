@@ -1,0 +1,652 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Château de Razat, vins bio de Bordeaux à Puynormand</title>
+<meta name="description" content="Rosé, blanc, rouge et crémant du Château de Razat, vins bio de Bordeaux vendus directement à la propriété à Puynormand (Gironde).">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Inter:wght@400;500;600&display=swap">
+<style>
+body{margin:0}
+::selection{background:#E9D3A0;color:#2A1A1D}
+a{color:#2A1A1D}a:hover{color:#6D1A2C}
+img{display:block}
+.rz-bottle{animation:rzTilt 7s ease-in-out infinite;transform-origin:0 0}
+.rz-stream{stroke-dasharray:160;animation:rzStream 7s ease-in-out infinite}
+.rz-fill{transform-box:fill-box;transform-origin:50% 100%;animation:rzFill 7s ease-in-out infinite}
+.rz-drop{animation:rzFloat 5s ease-in-out infinite}
+@keyframes rzTilt{0%,10%{transform:rotate(60deg)}30%,70%{transform:rotate(122deg)}90%,100%{transform:rotate(60deg)}}
+@keyframes rzStream{0%,28%{stroke-dashoffset:160;opacity:0}32%{opacity:1}34%{stroke-dashoffset:0}68%{stroke-dashoffset:0;opacity:1}74%,100%{stroke-dashoffset:-160;opacity:0}}
+@keyframes rzFill{0%,32%{transform:scaleY(0.04)}68%,92%{transform:scaleY(0.72)}100%{transform:scaleY(0.04)}}
+@keyframes rzFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+@media (prefers-reduced-motion: reduce){.rz-bottle{animation:none;transform:rotate(122deg)}.rz-stream{animation:none;stroke-dashoffset:0}.rz-fill{animation:none;transform:scaleY(0.72)}.rz-drop{animation:none}}
+.rz-reveal{}
+@supports (animation-timeline: view()){#domaine,#vins,#coffrets,#commander,#cadeaux,#annee,#faq,#avis{animation:rzReveal linear both;animation-timeline:view();animation-range:entry 0% entry 35%}}
+@keyframes rzReveal{from{opacity:0;transform:translateY(28px)}to{opacity:1;transform:none}}
+#vins img[alt^="Bouteille"]{box-shadow:0 8px 20px rgba(58,15,26,0.16)}
+#vins article{box-shadow:none}
+@media (prefers-reduced-motion: reduce){#domaine,#vins,#coffrets,#commander,#cadeaux,#annee,#faq,#avis{animation:none}}
+</style>
+
+<script defer src="https://cloud.umami.is/script.js" data-website-id="13679aeb-61d9-4b0e-b2c7-93343f8915ef"></script>
+</head>
+<body>
+
+<div style="width: 100%; box-sizing: border-box; background: #FAF6EF; color: #2A1A1D; font-family: 'Inter', system-ui, sans-serif; font-size: 17px; line-height: 1.6">
+
+<!-- BANDEAU MAJEURS -->
+<div style="background: #3A0F1A; color: #FAF6EF; font-size: 14px; line-height: 1.5">
+<div style="max-width: 1120px; margin: 0 auto; padding: 10px 32px; box-sizing: border-box; display: flex; flex-wrap: wrap; justify-content: center; gap: 4px 16px; text-align: center">
+<span>La vente d'alcool est interdite aux mineurs. Ce site est réservé aux personnes de 18 ans et plus.</span>
+<a href="#mentions" style="color: #E5C77E; font-weight: 600">Mentions légales et conditions de vente</a>
+</div>
+</div>
+
+<!-- EN-TÊTE -->
+<div style="position: sticky; top: 0; z-index: 20; background: rgba(250,246,239,0.94); border-bottom: 1px solid #E4D5B0"><header style="max-width: 1120px; margin: 0 auto; padding: 10px 32px; box-sizing: border-box; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 24px">
+<a href="#top" style="font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 600; font-size: 26px; color: #2A1A1D; text-decoration: none; padding: 12px 0">Château de Razat</a>
+<nav style="display: flex; flex-wrap: wrap; gap: 0 4px">
+<a href="#domaine" style="padding: 12px 11px; font-size: 12px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: #2A1A1D; text-decoration: none">Le domaine</a>
+<a href="#vins" style="padding: 12px 11px; font-size: 12px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: #2A1A1D; text-decoration: none">Nos vins</a>
+<a href="#coffrets" style="padding: 12px 11px; font-size: 12px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: #2A1A1D; text-decoration: none">Coffrets</a>
+<a href="#commander" style="padding: 12px 11px; font-size: 12px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: #2A1A1D; text-decoration: none">Commander</a>
+<a href="#visite" style="padding: 12px 11px; font-size: 12px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: #2A1A1D; text-decoration: none">Venir au château</a>
+<a href="#cadeaux" style="padding: 12px 11px; font-size: 12px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: #2A1A1D; text-decoration: none">Cadeaux</a>
+<a href="#faq" style="padding: 12px 11px; font-size: 12px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: #2A1A1D; text-decoration: none">Questions</a>
+<a href="#contact" style="padding: 12px 11px; font-size: 12px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: #2A1A1D; text-decoration: none">Contact</a>
+</nav>
+<div style="display: flex; flex-wrap: wrap; gap: 8px"><a href="tel:+33638665817" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 16px; box-sizing: border-box; background: #6D1A2C; color: #FFFFFF; border: 1px solid #B8963E; border-radius: 2px; text-decoration: none; font-weight: 600; font-size: 12.5px; letter-spacing: 0.1em">06 38 66 58 17</a><a href="tel:+33608267229" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 16px; box-sizing: border-box; background: #6D1A2C; color: #FFFFFF; border: 1px solid #B8963E; border-radius: 2px; text-decoration: none; font-weight: 600; font-size: 12.5px; letter-spacing: 0.1em">06 08 26 72 29</a></div>
+</header></div>
+
+<!-- ACCUEIL -->
+<section id="top" style="position: relative; width: 100%; min-height: 700px; display: flex; align-items: center; justify-content: center; overflow: hidden; background: #3A0F1A">
+<img src="images/hero-vignes.jpg" alt="Rangs de vigne du Château de Razat au coucher du soleil, avec le village en arrière-plan" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 45%">
+<div style="position: absolute; inset: 0; background: linear-gradient(180deg, rgba(58,15,26,0.6) 0%, rgba(58,15,26,0.55) 45%, rgba(58,15,26,0.88) 100%)"></div>
+<div aria-hidden="true" style="position: absolute; inset: 24px; border: 1px solid rgba(217,178,95,0.75)"></div>
+<div aria-hidden="true" style="position: absolute; inset: 32px; border: 1px solid rgba(217,178,95,0.28)"></div>
+<div style="position: relative; width: 100%; max-width: 860px; margin: 0 auto; padding: 96px 48px; box-sizing: border-box; color: #FFFFFF; text-align: center; display: flex; flex-direction: column; align-items: center">
+<div style="font-size: 12.5px; font-weight: 600; letter-spacing: 0.26em; text-transform: uppercase; color: #EBD7A4">Vins de Bordeaux · Puynormand, Gironde</div>
+<div aria-hidden="true" style="margin: 22px 0; display: flex; align-items: center; gap: 12px"><span style="display: block; width: 56px; height: 1px; background: #D9B25F"></span><span style="display: block; width: 7px; height: 7px; background: #D9B25F; transform: rotate(45deg)"></span><span style="display: block; width: 56px; height: 1px; background: #D9B25F"></span></div>
+<h1 style="margin: 0; font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 600; font-size: 80px; line-height: 1; letter-spacing: -0.01em; text-wrap: balance">Une maison de famille, <em style="font-weight: 500; color: #F1DFAE">des vins bio</em> de Bordeaux</h1>
+<p style="margin: 24px 0 0; max-width: 560px; font-size: 19px; color: #F4EDE0">Rosé, blanc, rouge et crémant du Château de Razat, vendus directement à la propriété par la famille Reygade. Dès 5 € la bouteille.</p>
+<div style="margin-top: 36px; display: flex; flex-wrap: wrap; justify-content: center; gap: 14px">
+<a href="#vins" style="display: inline-flex; align-items: center; min-height: 52px; padding: 0 32px; box-sizing: border-box; background: #D9B25F; color: #3A0F1A; border-radius: 2px; text-decoration: none; font-weight: 600; font-size: 13px; letter-spacing: 0.16em; text-transform: uppercase">Découvrir les vins</a>
+<a href="#visite" style="display: inline-flex; align-items: center; min-height: 52px; padding: 0 32px; box-sizing: border-box; border: 1px solid #D9B25F; color: #F4EDE0; border-radius: 2px; text-decoration: none; font-weight: 600; font-size: 13px; letter-spacing: 0.16em; text-transform: uppercase">Venir au château</a>
+</div>
+<div style="margin-top: 40px; display: inline-flex; align-items: center; padding: 7px 16px; border: 1px solid rgba(217,178,95,0.7); color: #EBD7A4; font-size: 13px; font-weight: 500; letter-spacing: 0.04em">Agriculture biologique · N° FR-BIO-20.250-0030176.2026.001</div>
+</div>
+</section>
+
+<!-- BANDEAU PRATIQUE -->
+<section style="background: #3A0F1A; color: #F4EDE0; border-top: 1px solid #D9B25F">
+<div style="max-width: 1120px; margin: 0 auto; padding: 18px 32px; box-sizing: border-box; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px 32px">
+<div style="display: flex; flex-wrap: wrap; gap: 4px 32px; font-size: 15px">
+<span><strong style="font-weight: 600; color: #EBD7A4">Ouvert 7 jours sur 7</strong>, jusqu'à 19 h</span>
+<span>Vente directe à la propriété</span>
+<span>15 Lieu-dit Razat, 33660 Puynormand</span>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 10px">
+<a href="tel:+33638665817" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 22px; box-sizing: border-box; background: #D9B25F; color: #3A0F1A; border-radius: 2px; text-decoration: none; font-weight: 600; font-size: 12.5px; letter-spacing: 0.14em; text-transform: uppercase">Appeler</a>
+<a href="https://www.google.com/maps/dir/?api=1&destination=15+Lieu-dit+Razat+33660+Puynormand" target="_blank" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 22px; box-sizing: border-box; border: 1px solid #D9B25F; color: #F4EDE0; border-radius: 2px; text-decoration: none; font-weight: 600; font-size: 12.5px; letter-spacing: 0.14em; text-transform: uppercase">Itinéraire</a>
+</div>
+</div>
+</section>
+
+<!-- CHIFFRES -->
+<section style="max-width: 1120px; margin: 0 auto; padding: 48px 32px 8px; box-sizing: border-box; display: flex; flex-wrap: wrap; gap: 24px 56px; justify-content: center; text-align: center">
+<div><div style="font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 600; font-size: 40px; line-height: 1.1">XIXe siècle</div><div style="font-size: 14px; color: #6B5A56">maison girondine d'origine</div></div>
+<div><div style="font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 600; font-size: 40px; line-height: 1.1">1972</div><div style="font-size: 14px; color: #6B5A56">reprise en main par la famille</div></div>
+<div><div style="font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 600; font-size: 40px; line-height: 1.1">Médaille d'argent</div><div style="font-size: 14px; color: #6B5A56">Concours de Bordeaux 2013, rosé 2012</div></div>
+</section>
+
+<!-- PANORAMA -->
+<section style="width: 100%">
+<img src="images/panorama.jpg" alt="Panorama des vignes de Puynormand et des collines boisées" style="width: 100%; max-width: 100%; height: 300px; object-fit: cover; object-position: 50% 60%">
+</section>
+
+<!-- ANIMATION -->
+<section aria-hidden="true" style="background: #F1E6D2">
+<div style="max-width: 1120px; margin: 0 auto; padding: 40px 32px; box-sizing: border-box; display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 16px 48px">
+<svg viewBox="0 0 400 260" width="340" style="max-width: 100%; height: auto">
+<defs><clipPath id="rzBowl"><path d="M250 120 L330 120 Q330 192 290 202 Q250 192 250 120 Z"/></clipPath></defs>
+<g class="rz-drop" style="animation-delay: 0s"><circle cx="60" cy="60" r="7" fill="#6D1A2C" opacity="0.55"/><circle cx="74" cy="72" r="7" fill="#6D1A2C" opacity="0.55"/><circle cx="52" cy="76" r="7" fill="#6D1A2C" opacity="0.55"/><path d="M62 52 Q70 38 84 36" stroke="#35513A" stroke-width="3" fill="none" stroke-linecap="round"/></g>
+<g class="rz-drop" style="animation-delay: 1.5s"><circle cx="360" cy="40" r="6" fill="#6D1A2C" opacity="0.4"/><circle cx="372" cy="50" r="6" fill="#6D1A2C" opacity="0.4"/><circle cx="352" cy="54" r="6" fill="#6D1A2C" opacity="0.4"/></g>
+<g clip-path="url(#rzBowl)"><rect class="rz-fill" x="250" y="120" width="80" height="84" fill="#E8909F"/></g>
+<path d="M250 120 L330 120 Q330 192 290 202 Q250 192 250 120 Z" fill="none" stroke="#3A0F1A" stroke-width="3" stroke-linejoin="round"/>
+<line x1="290" y1="202" x2="290" y2="238" stroke="#3A0F1A" stroke-width="3"/>
+<ellipse cx="290" cy="242" rx="32" ry="6" fill="none" stroke="#3A0F1A" stroke-width="3"/>
+<path class="rz-stream" d="M243 96 Q276 98 282 132 L282 190" stroke="#E8909F" stroke-width="5" fill="none" stroke-linecap="round"/>
+<g transform="translate(240 90)"><g class="rz-bottle">
+<path d="M-6 0 L6 0 L6 45 C6 62 18 70 18 90 L18 150 Q18 156 12 156 L-12 156 Q-18 156 -18 150 L-18 90 C-18 70 -6 62 -6 45 Z" fill="#35513A"/>
+<rect x="-7" y="0" width="14" height="12" rx="2" fill="#6D1A2C"/>
+<rect x="-18" y="96" width="36" height="40" fill="#FAF6EF"/>
+<rect x="-11" y="106" width="22" height="3" fill="#3A0F1A"/><rect x="-8" y="114" width="16" height="2" fill="#6B5A56"/>
+</g></g>
+</svg>
+<div style="min-width: 0; text-align: left">
+<div style="font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 600; font-size: 42px; line-height: 1.1; color: #3A0F1A">À la vôtre !</div>
+<div style="margin-top: 6px; color: #6B5A56">Du chai de Puynormand à votre table.</div>
+</div>
+</div>
+</section>
+
+<!-- LE DOMAINE -->
+<section id="domaine" style="background: #FFFDF8">
+<div style="max-width: 1120px; margin: 0 auto; padding: 88px 32px; box-sizing: border-box">
+<div style="display: flex; flex-wrap: wrap; gap: 40px 64px; align-items: flex-start">
+<div style="flex: 1 1 300px; min-width: 0">
+<div style="font-size: 13px; font-weight: 600; letter-spacing: 0.22em; text-transform: uppercase; color: #7E6322">Le domaine</div>
+<h2 style="margin: 12px 0 0; font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 600; font-size: 47px; line-height: 1.1; letter-spacing: -0.015em; text-wrap: balance">Une maison girondine, une même famille</h2>
+<div aria-hidden="true" style="width: 56px; height: 1px; background: #B8963E; margin: 6px 0 22px"></div>
+</div>
+<div style="flex: 1.4 1 420px; min-width: 0; max-width: 680px">
+<p style="margin: 0 0 16px">À Puynormand, sur les coteaux culminants de l'Est girondin, le Château de Razat est avant tout une histoire de famille. Cette maison girondine du XIXe siècle est reprise en main en 1972 par les Reygade, qui commencent à y cultiver la vigne depuis. En 1987, la famille crée l'EARL Château de Razat pour continuer l'exploitation ensemble, et les générations s'y relaient encore aujourd'hui : Julien et Bertrand Reygade vous répondent directement.</p>
+<p style="margin: 0 0 16px">Ici, on connaît chaque parcelle. On travaille la vigne en agriculture biologique, au rythme des saisons. Entre les rangs de vignes, l’entretien s’est orienté vers l’enherbement total par l’implantation de couverts végétaux. Le respect du sol, des insectes et des oiseaux qui vivent entre les rangs n'est pas un slogan, c'est la condition pour que la vigne reste en bonne santé d'une génération à l'autre.</p>
+<p style="margin: 0 0 16px">De cette terre sortent des bouteilles de vins simples, fruités et sincères, qui se partagent à table : un rosé frais, deux blancs, un rouge et un crémant pour les fêtes, puis du vin en fontaine pour les grandes tablées. Le rosé 2012 a obtenu une médaille d'argent au Concours de Bordeaux 2013.</p>
+<p style="margin: 0 0 16px">Tout est vendu directement à la propriété, sans intermédiaire, à des prix de vigneron. Le plus simple pour découvrir les vins : passer au château, pousser la porte du chai et goûter en compagnie de ceux qui les font.</p>
+</div>
+</div>
+<figure style="margin: 48px 0 0">
+<img src="images/chateau.jpg" alt="La maison du Château de Razat, en pierre claire avec ses volets blancs, sa terrasse à balustres et ses rangs de vigne au premier plan" style="width: 100%; max-width: 100%; aspect-ratio: 16 / 9; object-fit: cover; object-position: 50% 45%; border-radius: 3px">
+<figcaption style="margin-top: 8px; font-size: 14px; color: #6B5A56">Le Château de Razat, à Puynormand, au milieu de ses vignes.</figcaption>
+</figure>
+<div style="margin-top: 32px; display: flex; flex-wrap: wrap; gap: 16px">
+<figure style="flex: 2 1 420px; min-width: 0; margin: 0">
+<img src="images/coteau.jpg" alt="Coteau de vignes à Puynormand en été" style="width: 100%; max-width: 100%; height: 380px; object-fit: cover; border-radius: 3px">
+<figcaption style="margin-top: 8px; font-size: 14px; color: #6B5A56">Les vignes du domaine en été, sur les coteaux de Puynormand.</figcaption>
+</figure>
+<figure style="flex: 1 1 260px; min-width: 0; margin: 0">
+<img src="images/raisins.jpg" alt="Grappes de raisin noir sous le feuillage" style="width: 100%; max-width: 100%; height: 380px; object-fit: cover; border-radius: 3px">
+<figcaption style="margin-top: 8px; font-size: 14px; color: #6B5A56">Les raisins, avant les vendanges.</figcaption>
+</figure>
+</div>
+</div>
+</section>
+
+<!-- AU FIL DE L'ANNÉE -->
+<section style="max-width: 1120px; margin: 0 auto; padding: 88px 32px 40px; box-sizing: border-box">
+<div style="font-size: 13px; font-weight: 600; letter-spacing: 0.22em; text-transform: uppercase; color: #7E6322">Au fil de l'année</div>
+<h2 style="margin: 12px 0 32px; font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 600; font-size: 47px; line-height: 1.1; letter-spacing: -0.015em; text-wrap: balance">Le travail à la vigne</h2>
+<div aria-hidden="true" style="width: 56px; height: 1px; background: #B8963E; margin: 6px 0 22px"></div>
+<div style="display: flex; flex-wrap: wrap; gap: 16px">
+<figure style="flex: 1 1 300px; min-width: 0; margin: 0">
+<img src="images/printemps.jpg" alt="Tracteur dans les rangs de jeunes vignes au printemps, avec de l'herbe entre les rangs" style="width: 100%; max-width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 3px">
+<figcaption style="margin-top: 8px; font-size: 14px; color: #6B5A56">Au printemps, l'entretien des rangs enherbés.</figcaption>
+</figure>
+<figure style="flex: 1 1 300px; min-width: 0; margin: 0">
+<img src="images/tracteur.jpg" alt="Tracteur travaillant le sol à côté d'une parcelle de vigne" style="width: 100%; max-width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 3px">
+<figcaption style="margin-top: 8px; font-size: 14px; color: #6B5A56">Le travail du sol en été.</figcaption>
+</figure>
+<figure style="flex: 1 1 300px; min-width: 0; margin: 0">
+<img src="images/vendanges.jpg" alt="Machine à vendanger dans les rangs de vigne sous un ciel bleu" style="width: 100%; max-width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 3px">
+<figcaption style="margin-top: 8px; font-size: 14px; color: #6B5A56">Les vendanges, à l'automne.</figcaption>
+</figure>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 16px; margin-top: 16px">
+<figure style="flex: 1.4 1 300px; min-width: 0; margin: 0">
+<img src="images/rangs-printemps-1.jpg" alt="Rang de vigne tondu au printemps, avec l'herbe entre les rangs et les jeunes feuilles" style="width: 100%; max-width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 3px">
+<figcaption style="margin-top: 8px; font-size: 14px; color: #6B5A56">Entretien des rangs de vigne au printemps.</figcaption>
+</figure>
+<figure style="flex: 1 1 240px; min-width: 0; margin: 0">
+<img src="images/rangs-printemps-2.jpg" alt="Pied de vigne et herbe entre les rangs au printemps, avec le tracteur et la tondeuse" style="width: 100%; max-width: 100%; aspect-ratio: 4 / 3; object-fit: cover; object-position: 50% 60%; border-radius: 3px">
+<figcaption style="margin-top: 8px; font-size: 14px; color: #6B5A56">Entretien des rangs de vigne au printemps.</figcaption>
+</figure>
+</div>
+</section>
+
+<!-- VIDÉO : DU RAISIN À LA BOUTEILLE -->
+<section id="video" style="background: #3A0F1A; color: #F4EDE0; border-top: 1px solid #D9B25F; border-bottom: 1px solid #D9B25F">
+<div style="max-width: 1120px; margin: 0 auto; padding: 88px 32px; box-sizing: border-box; text-align: center">
+<div style="font-size: 13px; font-weight: 600; letter-spacing: 0.22em; text-transform: uppercase; color: #EBD7A4">De la terre à la bouteille</div>
+<h2 style="margin: 12px auto 0; max-width: 760px; font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 600; font-size: 47px; line-height: 1.1; letter-spacing: -0.015em; text-wrap: balance; color: #FFFFFF">Comment naissent nos vins</h2>
+<div aria-hidden="true" style="width: 56px; height: 1px; background: #D9B25F; margin: 14px auto 22px"></div>
+<p style="margin: 0 auto 36px; max-width: 620px; font-size: 18px; color: #E8DCC4">De la plantation de la vigne à la mise en bouteille, suivez en images les étapes de la vigne et de la vinification au Château de Razat. Une visite de deux minutes et demie, avec un peu de musique.</p>
+<div style="max-width: 900px; margin: 0 auto; padding: 10px; box-sizing: border-box; border: 1px solid #D9B25F; border-radius: 3px; background: rgba(0,0,0,0.25)">
+<video controls playsinline preload="metadata" poster="images/poster-video.jpg" aria-label="Vidéo : de la terre à la bouteille, les étapes de la vigne et du vin au Château de Razat" style="display: block; width: 100%; max-width: 100%; height: auto; aspect-ratio: 16 / 9; background: #000; border-radius: 2px">
+<source src="video/razat-vinification.mp4" type="video/mp4">
+Votre navigateur ne peut pas lire cette vidéo.
+</video>
+</div>
+<p style="margin: 16px 0 0; font-size: 14px; color: #C9BDA6">5 étapes à la vigne, 17 étapes au chai. Activez le son pour la musique.</p>
+</div>
+</section>
+
+<!-- NOS VINS -->
+<section id="vins" style="max-width: 1120px; margin: 0 auto; padding: 72px 32px 40px; box-sizing: border-box">
+<div style="display: flex; flex-wrap: wrap; gap: 32px 56px; align-items: center">
+<div style="flex: 1 1 340px; min-width: 0">
+<div style="font-size: 13px; font-weight: 600; letter-spacing: 0.22em; text-transform: uppercase; color: #7E6322">Nos vins · tarifs 2027</div>
+<h2 style="margin: 12px 0 12px; font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 600; font-size: 47px; line-height: 1.1; letter-spacing: -0.015em; text-wrap: balance">Quatre vins, un crémant, du vin en fontaine</h2>
+<div aria-hidden="true" style="width: 56px; height: 1px; background: #B8963E; margin: 6px 0 22px"></div>
+<p style="margin: 0; max-width: 520px; color: #6B5A56">Tous les prix sont en euros TTC, départ chai. Pour commander, contactez directement le château.</p>
+</div>
+<div style="flex: 1 1 340px; min-width: 0">
+<img src="images/gamme.jpg" alt="La gamme : rosé, blanc, douceur, crémant Cuvée Saint-Julien et Bordeaux Supérieur rouge" style="width: 100%; max-width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 3px">
+</div>
+</div>
+
+<!-- Catégorie : vins tranquilles -->
+<div style="margin-top: 64px; display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 4px 24px; border-bottom: 1.5px solid #2A1A1D; padding-bottom: 12px">
+<h3 style="margin: 0; font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 600; font-size: 33px; line-height: 1.2">Les vins de Razat</h3>
+<div style="font-size: 15px; color: #6B5A56">Rosé, blancs et rouge · bouteille de 75 cl</div>
+</div>
+<div style="margin-top: 24px; display: flex; flex-wrap: wrap; gap: 24px">
+
+<article style="flex: 1 1 460px; min-width: 0; box-sizing: border-box; background: #FFFDF8; border: 1px solid #E4D5B0; border-radius: 3px; padding: 20px; display: flex; gap: 20px">
+<img src="images/bouteille-rose.jpg" alt="Bouteille de Rosé de Razat" style="flex: none; width: 124px; height: 320px; object-fit: cover; object-position: 50% 50%; border-radius: 2px">
+<div style="flex: 1 1 auto; min-width: 0; display: flex; flex-direction: column; gap: 10px">
+<div>
+<div style="font-size: 13px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: #6D1A2C">Rosé</div>
+<h4 style="margin: 2px 0 0; font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 600; font-size: 28px; line-height: 1.15">Rosé de Razat</h4>
+<div style="font-size: 14px; color: #6B5A56">AOC Bordeaux rosé</div>
+</div>
+<p style="margin: 0; font-size: 15px; line-height: 1.5">Un rosé de Bordeaux frais, pour l'apéritif et les repas d'été. Accords suggérés : salades, grillades, cuisine du soleil.</p>
+<div style="margin-top: auto; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px">
+<div style="font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 600; font-size: 28px">5,00 €</div>
+<a href="#commander" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 18px; box-sizing: border-box; background: #6D1A2C; color: #FFFFFF; border-radius: 2px; text-decoration: none; font-weight: 600; font-size: 15px">Commander</a>
+</div>
+</div>
+</article>
+
+<article style="flex: 1 1 460px; min-width: 0; box-sizing: border-box; background: #FFFDF8; border: 1px solid #E4D5B0; border-radius: 3px; padding: 20px; display: flex; gap: 20px">
+<img src="images/bouteille-blanc.jpg" alt="Bouteille de Blanc de Razat" style="flex: none; width: 124px; height: 320px; object-fit: cover; object-position: 50% 50%; border-radius: 2px">
+<div style="flex: 1 1 auto; min-width: 0; display: flex; flex-direction: column; gap: 10px">
+<div>
+<div style="font-size: 13px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: #6D1A2C">Blanc</div>
+<h4 style="margin: 2px 0 0; font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 600; font-size: 28px; line-height: 1.15">Blanc de Razat</h4>
+<div style="font-size: 14px; color: #6B5A56">Vin blanc de Bordeaux</div>
+</div>
+<p style="margin: 0; font-size: 15px; line-height: 1.5">Un blanc de Bordeaux pour l'apéritif, les poissons et les fruits de mer. Accords suggérés : huîtres, poissons grillés, fromages de chèvre.</p>
+<div style="margin-top: auto; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px">
+<div style="font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 600; font-size: 28px">5,00 €</div>
+<a href="#commander" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 18px; box-sizing: border-box; background: #6D1A2C; color: #FFFFFF; border-radius: 2px; text-decoration: none; font-weight: 600; font-size: 15px">Commander</a>
+</div>
+</div>
+</article>
+
+<article style="flex: 1 1 460px; min-width: 0; box-sizing: border-box; background: #FFFDF8; border: 1px solid #E4D5B0; border-radius: 3px; padding: 20px; display: flex; gap: 20px">
+<img src="images/bouteille-douceur.jpg" alt="Bouteille de Douceur de Razat" style="flex: none; width: 124px; height: 320px; object-fit: cover; object-position: 50% 50%; border-radius: 2px">
+<div style="flex: 1 1 auto; min-width: 0; display: flex; flex-direction: column; gap: 10px">
+<div>
+<div style="font-size: 13px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: #6D1A2C">Blanc doux</div>
+<h4 style="margin: 2px 0 0; font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 600; font-size: 28px; line-height: 1.15">Douceur de Razat</h4>
+<div style="font-size: 14px; color: #6B5A56">Vin blanc de Bordeaux</div>
+</div>
+<p style="margin: 0; font-size: 15px; line-height: 1.5">Un blanc tout en douceur, pour l'apéritif ou le dessert. Accords suggérés : foie gras, fromages bleus, desserts aux fruits.</p>
+<div style="margin-top: auto; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px">
+<div style="font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 600; font-size: 28px">6,00 €</div>
+<a href="#commander" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 18px; box-sizing: border-box; background: #6D1A2C; color: #FFFFFF; border-radius: 2px; text-decoration: none; font-weight: 600; font-size: 15px">Commander</a>
+</div>
+</div>
+</article>
+
+<article style="flex: 1 1 460px; min-width: 0; box-sizing: border-box; background: #FFFDF8; border: 1px solid #E4D5B0; border-radius: 3px; padding: 20px; display: flex; gap: 20px">
+<div style="flex: none; width: 124px; height: 320px; border-radius: 2px; background: #FAF6EF; display: flex; align-items: center; justify-content: center">
+<img src="images/bouteille-rouge.jpg" alt="Bouteille de Rouge de Razat, Bordeaux Supérieur" style="width: 100%; height: 100%; object-fit: cover; object-position: 50% 50%; border-radius: 2px">
+</div>
+<div style="flex: 1 1 auto; min-width: 0; display: flex; flex-direction: column; gap: 10px">
+<div>
+<div style="font-size: 13px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: #6D1A2C">Rouge</div>
+<h4 style="margin: 2px 0 0; font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 600; font-size: 28px; line-height: 1.15">Bordeaux Supérieur 2022</h4>
+<div style="font-size: 14px; color: #6B5A56">AOC Bordeaux Supérieur</div>
+</div>
+<p style="margin: 0; font-size: 15px; line-height: 1.5">Un rouge de Bordeaux Supérieur, pour les viandes et les fromages. Accords suggérés : viandes rouges, volaille rôtie, fromages affinés.</p>
+<div style="margin-top: auto; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px">
+<div style="font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 600; font-size: 28px">6,00 €</div>
+<a href="#commander" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 18px; box-sizing: border-box; background: #6D1A2C; color: #FFFFFF; border-radius: 2px; text-decoration: none; font-weight: 600; font-size: 15px">Commander</a>
+</div>
+</div>
+</article>
+
+</div>
+
+<!-- Catégorie : crémant -->
+<div style="margin-top: 64px; display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 4px 24px; border-bottom: 1.5px solid #2A1A1D; padding-bottom: 12px">
+<h3 style="margin: 0; font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 600; font-size: 33px; line-height: 1.2">Le crémant</h3>
+<div style="font-size: 15px; color: #6B5A56">Pour les fêtes et les grandes occasions</div>
+</div>
+<div style="margin-top: 24px; display: flex; flex-wrap: wrap; gap: 24px; align-items: stretch">
+<article style="flex: 2 1 460px; min-width: 0; box-sizing: border-box; background: #FFFDF8; border: 1px solid #E4D5B0; border-radius: 3px; padding: 20px; display: flex; gap: 20px">
+<img src="images/bouteille-cremant.jpg" alt="Bouteille de Crémant de Bordeaux brut Cuvée Saint-Julien" style="flex: none; width: 124px; height: 320px; object-fit: cover; object-position: 50% 50%; border-radius: 2px">
+<div style="flex: 1 1 auto; min-width: 0; display: flex; flex-direction: column; gap: 10px">
+<div>
+<div style="font-size: 13px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: #6D1A2C">Crémant · brut</div>
+<h4 style="margin: 2px 0 0; font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 600; font-size: 28px; line-height: 1.15">Cuvée Saint-Julien</h4>
+<div style="font-size: 14px; color: #6B5A56">AOC Crémant de Bordeaux · Grand vin de Bordeaux</div>
+</div>
+<p style="margin: 0; font-size: 15px; line-height: 1.5">Un crémant de Bordeaux brut, pour l'apéritif et les fêtes. Accords suggérés : apéritif, entrées, desserts.</p>
+<div style="margin-top: auto; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px">
+<div style="font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 600; font-size: 28px">9,00 €</div>
+<a href="#commander" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 18px; box-sizing: border-box; background: #6D1A2C; color: #FFFFFF; border-radius: 2px; text-decoration: none; font-weight: 600; font-size: 15px">Commander</a>
+</div>
+</div>
+</article>
+<div style="flex: 1 1 280px; min-width: 0; box-sizing: border-box; background: #3A0F1A; color: #FAF6EF; border-radius: 3px; padding: 28px; display: flex; flex-direction: column; justify-content: center; gap: 8px">
+<div style="font-size: 13px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: #E5C77E">Offre</div>
+<div style="font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 600; font-size: 31px; line-height: 1.2; color: #FAF6EF">Les 6 bouteilles de Cuvée Saint-Julien</div>
+<div style="font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 600; font-size: 47px; line-height: 1.1; color: #FAF6EF">50,00 €</div>
+<div style="font-size: 14px; color: #E5C77E">au lieu de 54,00 €</div>
+</div>
+</div>
+
+<!-- Catégorie : BiB -->
+<div style="margin-top: 64px; display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 4px 24px; border-bottom: 1.5px solid #2A1A1D; padding-bottom: 12px">
+<h3 style="margin: 0; font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 600; font-size: 33px; line-height: 1.2">Le vin en fontaine</h3>
+<div style="font-size: 15px; color: #6B5A56">BiB (Bag-in-Box), rouge ou rosé</div>
+</div>
+<div style="margin-top: 24px; display: flex; flex-wrap: wrap; gap: 24px">
+<div style="flex: 1 1 300px; min-width: 0; box-sizing: border-box; background: #FFFDF8; border: 1px solid #E4D5B0; border-radius: 3px; padding: 24px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px">
+<img src="images/bib-3l-rose.jpg" alt="BiB de 3 litres de Rosé de Razat, certifié agriculture biologique" style="flex: none; width: 96px; height: 120px; object-fit: cover; object-position: 50% 62%; border-radius: 2px">
+<img src="images/bib-3l-rouge.jpg" alt="BiB de 3 litres de Rouge de Razat, certifié agriculture biologique" style="flex: none; width: 96px; height: 120px; object-fit: cover; object-position: 50% 62%; border-radius: 2px">
+<div style="flex: 1 1 120px; min-width: 0">
+<div style="font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 600; font-size: 28px">BiB 3 litres</div>
+<div style="font-size: 14px; color: #6B5A56">Rouge ou rosé</div>
+</div>
+<div style="font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 600; font-size: 33px">10,00 €</div>
+</div>
+<div style="flex: 1 1 300px; min-width: 0; box-sizing: border-box; background: #FFFDF8; border: 1px solid #E4D5B0; border-radius: 3px; padding: 24px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px">
+<div>
+<div style="font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 600; font-size: 28px">BiB 5 litres</div>
+<div style="font-size: 14px; color: #6B5A56">Rouge ou rosé</div>
+</div>
+<div style="font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 600; font-size: 33px">16,00 €</div>
+</div>
+<div style="flex: 1 1 300px; min-width: 0; box-sizing: border-box; background: #FFFDF8; border: 1px solid #E4D5B0; border-radius: 3px; padding: 24px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px">
+<div>
+<div style="font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 600; font-size: 28px">BiB 10 litres</div>
+<div style="font-size: 14px; color: #6B5A56">Rouge ou rosé</div>
+</div>
+<div style="font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 600; font-size: 33px">31,00 €</div>
+</div>
+<div style="flex: 1 1 300px; min-width: 0; box-sizing: border-box; background: #FFFDF8; border: 1px solid #E4D5B0; border-radius: 3px; padding: 24px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px">
+<div>
+<div style="font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 600; font-size: 28px">BiB 20 litres</div>
+<div style="font-size: 14px; color: #6B5A56">Rouge ou rosé</div>
+</div>
+<div style="font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 600; font-size: 33px">60,00 €</div>
+</div>
+</div>
+</section>
+
+<!-- COFFRETS -->
+<section id="coffrets" style="background: #FFFDF8; margin-top: 40px">
+<div style="max-width: 1120px; margin: 0 auto; padding: 88px 32px; box-sizing: border-box">
+<div style="font-size: 13px; font-weight: 600; letter-spacing: 0.22em; text-transform: uppercase; color: #7E6322">Coffrets cadeaux</div>
+<h2 style="margin: 12px 0 12px; font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 600; font-size: 47px; line-height: 1.1; letter-spacing: -0.015em; text-wrap: balance">Un cadeau authentique, 100 % bio</h2>
+<div aria-hidden="true" style="width: 56px; height: 1px; background: #B8963E; margin: 6px 0 22px"></div>
+<p style="margin: 0 0 40px; max-width: 560px; color: #6B5A56">Pour les fêtes, les remerciements ou les cadeaux d'entreprise. Pour les commandes de comités d'entreprise, contactez le château.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 24px; align-items: stretch">
+<article style="flex: 1 1 460px; min-width: 0; box-sizing: border-box; background: #FAF6EF; border-radius: 3px; overflow: hidden; display: flex; flex-direction: column">
+<img src="images/coffret-bois.jpg" alt="Coffret en bois de 4 bouteilles, Les Grands Vins de Bordeaux, avec les vins blanc, rosé, rouge et douceur de Razat" style="width: 100%; max-width: 100%; aspect-ratio: 4 / 3; object-fit: cover">
+<div style="padding: 24px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px 16px">
+<div style="min-width: 0">
+<h3 style="margin: 0; font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 600; font-size: 28px; line-height: 1.2">Coffret bois 4 bouteilles</h3>
+<div style="font-size: 15px; color: #6B5A56">Blanc, rosé, rouge et douceur de Razat</div>
+</div>
+<div style="font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 600; font-size: 38px">35,00 €</div>
+</div>
+</article>
+<article style="flex: 1 1 300px; min-width: 0; box-sizing: border-box; background: #FAF6EF; border-radius: 3px; overflow: hidden; display: flex; flex-direction: column">
+<img src="images/coffret-3-bouteilles.jpg" alt="Coffret carton avec poignée de 3 bouteilles, ici rosé, rouge et douceur de Razat" style="width: 100%; max-width: 100%; aspect-ratio: 4 / 4.6; object-fit: cover; object-position: 50% 62%">
+<div style="flex: 1 1 auto; padding: 24px; display: flex; flex-direction: column; justify-content: space-between; gap: 24px">
+<div>
+<h3 style="margin: 0 0 8px; font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 600; font-size: 28px; line-height: 1.2">Coffret 3 bouteilles</h3>
+<div style="font-size: 15px; color: #6B5A56">Coffret carton avec poignée. Le choix des 3 bouteilles est libre : composez votre coffret avec les 3 vins de votre choix.</div>
+</div>
+<div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px">
+<div style="font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 600; font-size: 38px">25,00 €</div>
+<a href="#commander" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 18px; box-sizing: border-box; background: #6D1A2C; color: #FFFFFF; border-radius: 2px; text-decoration: none; font-weight: 600; font-size: 15px">Commander</a>
+</div>
+</div>
+</article>
+</div>
+</div>
+</section>
+
+<!-- COMMANDER -->
+<section id="commander" style="max-width: 1120px; margin: 0 auto; padding: 88px 32px; box-sizing: border-box">
+<div style="font-size: 13px; font-weight: 600; letter-spacing: 0.22em; text-transform: uppercase; color: #7E6322">Commander</div>
+<h2 style="margin: 12px 0 12px; font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 600; font-size: 47px; line-height: 1.1; letter-spacing: -0.015em; text-wrap: balance">Comment commander ?</h2>
+<div aria-hidden="true" style="width: 56px; height: 1px; background: #B8963E; margin: 6px 0 22px"></div>
+<p style="margin: 0 0 40px; max-width: 600px; color: #6B5A56">Pas de paiement en ligne : la commande se fait directement avec la famille, comme à la propriété.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 24px">
+<div style="flex: 1 1 260px; min-width: 0; box-sizing: border-box; background: #FFFDF8; border: 1px solid #E4D5B0; border-radius: 3px; padding: 28px">
+<div style="font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 600; font-size: 38px; color: #6D1A2C">1</div>
+<h3 style="margin: 8px 0; font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 600; font-size: 26px">Choisissez vos vins</h3>
+<p style="margin: 0; font-size: 16px">Repérez les bouteilles, le crémant, les BiB ou les coffrets de la page « Nos vins » et notez les quantités.</p>
+</div>
+<div style="flex: 1 1 260px; min-width: 0; box-sizing: border-box; background: #FFFDF8; border: 1px solid #E4D5B0; border-radius: 3px; padding: 28px">
+<div style="font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 600; font-size: 38px; color: #6D1A2C">2</div>
+<h3 style="margin: 8px 0; font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 600; font-size: 26px">Contactez le château</h3>
+<p style="margin: 0; font-size: 16px">Par téléphone : Julien 06 38 66 58 17 ou Bertrand 06 08 26 72 29.<br>Par e-mail : chateau.razat@orange.fr</p>
+</div>
+<div style="flex: 1 1 260px; min-width: 0; box-sizing: border-box; background: #FFFDF8; border: 1px solid #E4D5B0; border-radius: 3px; padding: 28px">
+<div style="font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 600; font-size: 38px; color: #6D1A2C">3</div>
+<h3 style="margin: 8px 0; font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 600; font-size: 26px">Retrait ou livraison</h3>
+<p style="margin: 0; font-size: 16px">Retrait au château ou livraison à convenir ensemble. Règlement en espèces, carte bancaire ou chèque à l'ordre de l'EARL Château de Razat, virement sur demande.</p>
+</div>
+</div>
+<p style="margin: 24px 0 0; font-size: 14px; color: #6B5A56">Prix TTC, départ chai. Vente d'alcool interdite aux mineurs. Voir les <a href="#mentions" style="color: #6B5A56">conditions de vente</a>.</p>
+</section>
+
+<!-- cadeaux -->
+<section id="cadeaux" style="background: #FAF6EF">
+<div style="max-width: 1120px; margin: 0 auto; padding: 72px 32px; box-sizing: border-box">
+<div style="font-size: 13px; font-weight: 600; letter-spacing: 0.22em; text-transform: uppercase; color: #7E6322">Idées cadeaux</div>
+<h2 style="margin: 12px 0 12px; font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 600; font-size: 42px; line-height: 1.1; letter-spacing: -0.015em; text-wrap: balance">Offrir un vin bio de Bordeaux</h2>
+<div aria-hidden="true" style="width: 56px; height: 1px; background: #B8963E; margin: 6px 0 22px"></div>
+<p style="margin: 0 0 32px; max-width: 560px; color: #6B5A56">Pour Noël, une fête, un remerciement ou un cadeau d'entreprise.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 16px"><div style="flex: 1 1 240px; min-width: 0; box-sizing: border-box; background: #FFFDF8; border: 1px solid #E4D5B0; border-radius: 3px; padding: 24px"><h3 style="margin: 0 0 8px; font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 600; font-size: 24px; line-height: 1.25">Le coffret bois, 35 €</h3><p style="margin: 0; font-size: 16px">4 bouteilles (blanc, rosé, rouge, douceur) dans un coffret en bois : le cadeau le plus complet.</p></div><div style="flex: 1 1 240px; min-width: 0; box-sizing: border-box; background: #FFFDF8; border: 1px solid #E4D5B0; border-radius: 3px; padding: 24px"><h3 style="margin: 0 0 8px; font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 600; font-size: 24px; line-height: 1.25">Le coffret 3 bouteilles, 25 €</h3><p style="margin: 0; font-size: 16px">Un cadeau simple, à petit prix, dans un coffret carton avec poignée.</p></div><div style="flex: 1 1 240px; min-width: 0; box-sizing: border-box; background: #FFFDF8; border: 1px solid #E4D5B0; border-radius: 3px; padding: 24px"><h3 style="margin: 0 0 8px; font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 600; font-size: 24px; line-height: 1.25">Le crémant, 9 € ou 50 € les 6</h3><p style="margin: 0; font-size: 16px">Pour trinquer aux fêtes, aux mariages et aux anniversaires.</p></div><div style="flex: 1 1 240px; min-width: 0; box-sizing: border-box; background: #FFFDF8; border: 1px solid #E4D5B0; border-radius: 3px; padding: 24px"><h3 style="margin: 0 0 8px; font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 600; font-size: 24px; line-height: 1.25">Pour les entreprises</h3><p style="margin: 0; font-size: 16px">Comités d'entreprise, clients, collaborateurs : contactez le château pour une commande sur mesure.</p></div></div>
+</div>
+</section>
+
+<!-- annee -->
+<section id="annee" style="background: #FFFDF8">
+<div style="max-width: 1120px; margin: 0 auto; padding: 72px 32px; box-sizing: border-box">
+<div style="font-size: 13px; font-weight: 600; letter-spacing: 0.22em; text-transform: uppercase; color: #7E6322">Au fil des saisons</div>
+<h2 style="margin: 12px 0 12px; font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 600; font-size: 42px; line-height: 1.1; letter-spacing: -0.015em; text-wrap: balance">Une année à la vigne</h2>
+<div aria-hidden="true" style="width: 56px; height: 1px; background: #B8963E; margin: 6px 0 22px"></div>
+<p style="margin: 0 0 32px; max-width: 560px; color: #6B5A56">Le rythme du travail sur le domaine, de l'hiver aux vendanges.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 16px"><div style="flex: 1 1 240px; min-width: 0; box-sizing: border-box; background: #FFFDF8; border: 1px solid #E4D5B0; border-radius: 3px; padding: 24px"><h3 style="margin: 0 0 8px; font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 600; font-size: 24px; line-height: 1.25">Hiver</h3><p style="margin: 0; font-size: 16px">Taille de la vigne et entretien des parcelles. Le travail de fond pour la récolte à venir.</p></div><div style="flex: 1 1 240px; min-width: 0; box-sizing: border-box; background: #FFFDF8; border: 1px solid #E4D5B0; border-radius: 3px; padding: 24px"><h3 style="margin: 0 0 8px; font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 600; font-size: 24px; line-height: 1.25">Printemps</h3><p style="margin: 0; font-size: 16px">Reprise de la végétation, entretien des rangs enherbés et surveillance de la vigne.</p></div><div style="flex: 1 1 240px; min-width: 0; box-sizing: border-box; background: #FFFDF8; border: 1px solid #E4D5B0; border-radius: 3px; padding: 24px"><h3 style="margin: 0 0 8px; font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 600; font-size: 24px; line-height: 1.25">Été</h3><p style="margin: 0; font-size: 16px">Travail du sol, soin du feuillage et suivi de la maturité des raisins.</p></div><div style="flex: 1 1 240px; min-width: 0; box-sizing: border-box; background: #FFFDF8; border: 1px solid #E4D5B0; border-radius: 3px; padding: 24px"><h3 style="margin: 0 0 8px; font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 600; font-size: 24px; line-height: 1.25">Automne</h3><p style="margin: 0; font-size: 16px">Vendanges, puis vinification au chai.</p></div></div>
+</div>
+</section>
+
+<!-- FAQ -->
+<section id="faq" style="max-width: 760px; margin: 0 auto; padding: 72px 32px; box-sizing: border-box">
+<div style="font-size: 13px; font-weight: 600; letter-spacing: 0.22em; text-transform: uppercase; color: #7E6322">Questions fréquentes</div>
+<h2 style="margin: 12px 0 24px; font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 600; font-size: 42px; line-height: 1.1; letter-spacing: -0.015em; text-wrap: balance">Vos questions, nos réponses</h2>
+<div aria-hidden="true" style="width: 56px; height: 1px; background: #B8963E; margin: 6px 0 22px"></div>
+<div style="border-top: 1px solid #E4D5B0; padding: 20px 0">
+<h3 style="margin: 0 0 6px; font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 600; font-size: 24px; line-height: 1.3">Peut-on goûter les vins avant d'acheter ?</h3>
+<p style="margin: 0; font-size: 16px">Oui, le château propose la dégustation et la vente à la propriété. Le plus simple est d'appeler avant de venir : 06 38 66 58 17.</p>
+</div>
+<div style="border-top: 1px solid #E4D5B0; padding: 20px 0">
+<h3 style="margin: 0 0 6px; font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 600; font-size: 24px; line-height: 1.3">Quels sont les horaires d'ouverture ?</h3>
+<p style="margin: 0; font-size: 16px">Du lundi au vendredi de 8h30 à 19h, le samedi et le dimanche de 9h à 19h, hors jours fériés. Appelez pour confirmer.</p>
+</div>
+<div style="border-top: 1px solid #E4D5B0; padding: 20px 0">
+<h3 style="margin: 0 0 6px; font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 600; font-size: 24px; line-height: 1.3">Comment passer commande ?</h3>
+<p style="margin: 0; font-size: 16px">Par téléphone (Julien 06 38 66 58 17, Bertrand 06 08 26 72 29) ou par e-mail à chateau.razat@orange.fr. Il n'y a pas de paiement en ligne.</p>
+</div>
+<div style="border-top: 1px solid #E4D5B0; padding: 20px 0">
+<h3 style="margin: 0 0 6px; font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 600; font-size: 24px; line-height: 1.3">Comment régler ma commande ?</h3>
+<p style="margin: 0; font-size: 16px">En espèces, par carte bancaire ou par chèque à l'ordre de l'EARL Château de Razat. Virement bancaire possible sur demande.</p>
+</div>
+<div style="border-top: 1px solid #E4D5B0; padding: 20px 0">
+<h3 style="margin: 0 0 6px; font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 600; font-size: 24px; line-height: 1.3">Livrez-vous ?</h3>
+<p style="margin: 0; font-size: 16px">Les prix sont TTC, départ chai. Une livraison peut être organisée : contactez le château pour les modalités et les frais.</p>
+</div>
+<div style="border-top: 1px solid #E4D5B0; padding: 20px 0">
+<h3 style="margin: 0 0 6px; font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 600; font-size: 24px; line-height: 1.3">Les vins sont-ils bio ?</h3>
+<p style="margin: 0; font-size: 16px">Le domaine est cultivé en agriculture biologique. Numéro de référencement bio : FR-BIO-20.250-0030176.2026.001.</p>
+</div>
+<div style="border-top: 1px solid #E4D5B0; padding: 20px 0">
+<h3 style="margin: 0 0 6px; font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 600; font-size: 24px; line-height: 1.3">Proposez-vous des cadeaux pour les entreprises ?</h3>
+<p style="margin: 0; font-size: 16px">Oui : coffrets de 3 ou 4 bouteilles, et commandes pour comités d'entreprise sur demande.</p>
+</div>
+<div style="border-top: 1px solid #E4D5B0; padding: 20px 0">
+<h3 style="margin: 0 0 6px; font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 600; font-size: 24px; line-height: 1.3">Puis-je commander si je suis mineur ?</h3>
+<p style="margin: 0; font-size: 16px">Non. La vente d'alcool est interdite aux mineurs, et une pièce d'identité peut être demandée.</p>
+</div>
+</section>
+
+<!-- AVIS GOOGLE -->
+<section id="avis" style="background: #FFFDF8">
+<div style="max-width: 1120px; margin: 0 auto; padding: 72px 32px; box-sizing: border-box; display: flex; flex-wrap: wrap; gap: 32px 56px; align-items: center">
+<div style="flex: 1 1 340px; min-width: 0">
+<div style="font-size: 13px; font-weight: 600; letter-spacing: 0.22em; text-transform: uppercase; color: #7E6322">Avis clients</div>
+<h2 style="margin: 12px 0 12px; font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 600; font-size: 42px; line-height: 1.1; letter-spacing: -0.015em; text-wrap: balance">Ils nous ont fait confiance</h2>
+<div aria-hidden="true" style="width: 56px; height: 1px; background: #B8963E; margin: 6px 0 22px"></div>
+<p style="margin: 0; max-width: 480px; color: #6B5A56">Lisez les avis laissés par nos visiteurs et clients sur Google, ou donnez le vôtre après votre passage au château.</p>
+</div>
+<div style="flex: 1 1 340px; min-width: 0; box-sizing: border-box; background: #FAF6EF; border-radius: 3px; padding: 28px; display: flex; flex-direction: column; gap: 16px">
+<div style="display: flex; flex-wrap: wrap; gap: 10px">
+<a href="https://www.google.com/maps/search/?api=1&query=Ch%C3%A2teau+de+Razat+Puynormand" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; min-height: 48px; padding: 0 20px; box-sizing: border-box; background: #6D1A2C; color: #FFFFFF; border-radius: 2px; text-decoration: none; font-weight: 600; font-size: 15px">Lire les avis sur Google</a>
+<a href="https://www.google.com/maps/search/?api=1&query=Ch%C3%A2teau+de+Razat+Puynormand" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; min-height: 48px; padding: 0 20px; box-sizing: border-box; border: 1.5px solid #2A1A1D; color: #2A1A1D; border-radius: 2px; text-decoration: none; font-weight: 600; font-size: 15px">Laisser un avis</a>
+</div>
+</div>
+</div>
+</section>
+
+<!-- VENIR AU CHÂTEAU -->
+<section id="visite" style="background: #3A0F1A; color: #FAF6EF">
+<div style="max-width: 1120px; margin: 0 auto; padding: 88px 32px; box-sizing: border-box; display: flex; flex-wrap: wrap; gap: 40px 56px; align-items: center">
+<div style="flex: 1 1 380px; min-width: 0">
+<div style="font-size: 13px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: #E5C77E">Venir au château</div>
+<h2 style="margin: 12px 0 32px; font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 600; font-size: 47px; line-height: 1.1; letter-spacing: -0.015em; text-wrap: balance; color: #FAF6EF">Goûter avant d'acheter</h2>
+<div aria-hidden="true" style="width: 56px; height: 1px; background: #B8963E; margin: 6px 0 22px"></div>
+<div style="display: flex; flex-wrap: wrap; gap: 28px 32px">
+<div style="flex: 1 1 200px; min-width: 0">
+<div style="font-size: 13px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: #E5C77E">Adresse</div>
+<div style="margin-top: 6px">Château de Razat<br>15 Lieu-dit Razat<br>33660 Puynormand<br>Gironde, Nouvelle-Aquitaine</div>
+</div>
+<div style="flex: 1 1 200px; min-width: 0">
+<div style="font-size: 13px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: #E5C77E">Horaires</div>
+<div style="margin-top: 6px">Du lundi au vendredi : 8h30 – 19h<br>Samedi et dimanche : 9h – 19h<br><span style="font-size: 14px; color: #E5C77E">Hors jours fériés. Appelez avant de venir : 06 38 66 58 17.</span></div>
+</div>
+<div style="flex: 1 1 200px; min-width: 0">
+<div style="font-size: 13px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: #E5C77E">Dégustation</div>
+<div style="margin-top: 6px">Dégustation et vente à la propriété. Pensez à désigner un conducteur.</div>
+</div>
+<div style="flex: 1 1 100%; min-width: 0; display: flex; flex-wrap: wrap; gap: 10px"><a href="https://www.google.com/maps/dir/?api=1&destination=15+Lieu-dit+Razat+33660+Puynormand" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; min-height: 48px; padding: 0 20px; box-sizing: border-box; background: #FAF6EF; color: #3A0F1A; border-radius: 2px; text-decoration: none; font-weight: 600; font-size: 15px">Itinéraire</a><a href="tel:+33638665817" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 20px; box-sizing: border-box; background: #6D1A2C; color: #FFFFFF; border: 1px solid #B8963E; border-radius: 2px; text-decoration: none; font-weight: 600; font-size: 12.5px; letter-spacing: 0.12em; text-transform: uppercase">06 38 66 58 17</a></div>
+<div style="flex: 1 1 200px; min-width: 0">
+<div style="font-size: 13px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: #E5C77E">Entreprises</div>
+<div style="margin-top: 6px">Commandes pour comités d'entreprise et cadeaux de fin d'année : nous contacter.</div>
+</div>
+</div>
+</div>
+<div style="flex: 1 1 300px; min-width: 0">
+<img src="images/chai.jpg" alt="Le chai du domaine, un bâtiment en pierre claire avec une grande porte rouge cintrée, bordé de cyprès" style="width: 100%; max-width: 100%; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 3px">
+</div>
+</div>
+</section>
+
+<!-- MENTIONS LÉGALES ET CONDITIONS DE VENTE -->
+<section id="mentions" style="background: #FAF6EF">
+<div style="max-width: 1120px; margin: 0 auto; padding: 88px 32px; box-sizing: border-box">
+<div style="font-size: 13px; font-weight: 600; letter-spacing: 0.22em; text-transform: uppercase; color: #7E6322">Informations légales</div>
+<h2 style="margin: 12px 0 12px; font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 600; font-size: 47px; line-height: 1.1; letter-spacing: -0.015em; text-wrap: balance">Mentions légales et conditions de vente</h2>
+<div aria-hidden="true" style="width: 56px; height: 1px; background: #B8963E; margin: 6px 0 22px"></div>
+<p style="margin: 0 0 40px; max-width: 640px; color: #6B5A56">Modèle à faire relire par le vigneron et son comptable ou la douane avant la mise en ligne. Les informations entre crochets sont à remplir.</p>
+
+<div style="background: #FFFDF8; border: 1.5px solid #6D1A2C; border-radius: 3px; padding: 24px 28px; box-sizing: border-box; margin-bottom: 24px; display: flex; flex-wrap: wrap; align-items: center; gap: 16px 24px">
+<div style="flex: 1 1 360px; min-width: 0">
+<h3 style="margin: 0 0 6px; font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 600; font-size: 26px; line-height: 1.2">Interdit aux mineurs</h3>
+<p style="margin: 0; font-size: 16px">La vente d'alcool aux mineurs de moins de 18 ans est interdite. En validant sa commande, l'acheteur déclare avoir 18 ans révolus. Une pièce d'identité peut être demandée à la livraison ou au retrait, et la commande est refusée si la majorité n'est pas établie.</p>
+</div>
+<div style="flex: 0 0 auto; width: 72px; height: 72px; border-radius: 36px; border: 3px solid #6D1A2C; color: #6D1A2C; display: flex; align-items: center; justify-content: center; font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 600; font-size: 33px" aria-label="Interdit aux moins de 18 ans">-18</div>
+</div>
+
+<div style="display: flex; flex-wrap: wrap; gap: 24px">
+
+<div style="flex: 1 1 340px; min-width: 0; box-sizing: border-box; background: #FFFDF8; border: 1px solid #E4D5B0; border-radius: 3px; padding: 28px">
+<h3 style="margin: 0 0 12px; font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 600; font-size: 26px; line-height: 1.2">Éditeur du site</h3>
+<p style="margin: 0; font-size: 16px">EARL Château de Razat (exploitation agricole à responsabilité limitée), créée en 1987<br>15 Lieu-dit Razat, 33660 Puynormand<br>SIREN : 341 226 892 · SIRET : 341 226 892 00014<br>Activité : culture de la vigne (code APE 0121Z)<br>N° TVA intracommunautaire : FR 15 341 226 892<br>Agriculture biologique, n° de référencement : FR-BIO-20.250-0030176.2026.001<br>Gérant et directeur de la publication : Julien Reygade<br>Contact : chateau.razat@orange.fr · 06 38 66 58 17<br>Hébergeur : GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis · github.com</p>
+</div>
+
+<div style="flex: 1 1 340px; min-width: 0; box-sizing: border-box; background: #FFFDF8; border: 1px solid #E4D5B0; border-radius: 3px; padding: 28px">
+<h3 style="margin: 0 0 12px; font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 600; font-size: 26px; line-height: 1.2">Santé et consommation</h3>
+<p style="margin: 0 0 12px; font-size: 16px"><strong>L'abus d'alcool est dangereux pour la santé. À consommer avec modération.</strong></p>
+<p style="margin: 0 0 12px; font-size: 16px">Pas d'alcool pendant la grossesse : la consommation de boissons alcoolisées par les femmes enceintes, même en faible quantité, peut avoir des conséquences graves sur la santé de l'enfant.</p>
+<p style="margin: 0; font-size: 16px">Les informations de ce site sont données pour faire connaître les produits du domaine et ne constituent pas une incitation à consommer.</p>
+</div>
+
+<div style="flex: 1 1 340px; min-width: 0; box-sizing: border-box; background: #FFFDF8; border: 1px solid #E4D5B0; border-radius: 3px; padding: 28px">
+<h3 style="margin: 0 0 12px; font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 600; font-size: 26px; line-height: 1.2">Prix et commande</h3>
+<p style="margin: 0 0 12px; font-size: 16px">Les prix sont indiqués en euros, toutes taxes comprises (TVA et droits d'accises inclus), marchandise départ chai. Ils correspondent au tarif 2027 et peuvent évoluer.</p>
+<p style="margin: 0; font-size: 16px">La commande est confirmée par le château après accord sur la disponibilité et le règlement. Les vins sont proposés dans la limite des stocks. Les millésimes et les photos peuvent varier légèrement.</p>
+</div>
+
+<div style="flex: 1 1 340px; min-width: 0; box-sizing: border-box; background: #FFFDF8; border: 1px solid #E4D5B0; border-radius: 3px; padding: 28px">
+<h3 style="margin: 0 0 12px; font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 600; font-size: 26px; line-height: 1.2">Paiement</h3>
+<p style="margin: 0 0 12px; font-size: 16px">Règlement en espèces, par carte bancaire ou par chèque bancaire à l'ordre de l'EARL Château de Razat. Règlement par virement bancaire possible : nous contacter.</p>
+<p style="margin: 0; font-size: 16px">Les produits restent la pleine propriété du château tant que la totalité de la somme due n'est pas réglée.</p>
+</div>
+
+<div style="flex: 1 1 340px; min-width: 0; box-sizing: border-box; background: #FFFDF8; border: 1px solid #E4D5B0; border-radius: 3px; padding: 28px">
+<h3 style="margin: 0 0 12px; font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 600; font-size: 26px; line-height: 1.2">Expédition et livraison</h3>
+<p style="margin: 0 0 12px; font-size: 16px">Retrait au château à Puynormand, ou livraison : contactez le château pour les modalités, les délais et les frais. Livraison en France métropolitaine. Pour un autre pays, contactez le château.</p>
+<p style="margin: 0 0 12px; font-size: 16px">Le destinataire doit être majeur et présent. À la réception, vérifiez le colis devant le livreur : en cas de casse ou de carton abîmé, notez des réserves précises sur le bon de livraison et prévenez le château sous 3 jours.</p>
+<p style="margin: 0; font-size: 16px">Pour une livraison hors de France, l'acheteur est responsable du respect des règles et des taxes de son pays.</p>
+</div>
+
+<div style="flex: 1 1 340px; min-width: 0; box-sizing: border-box; background: #FFFDF8; border: 1px solid #E4D5B0; border-radius: 3px; padding: 28px">
+<h3 style="margin: 0 0 12px; font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 600; font-size: 26px; line-height: 1.2">Rétractation et garanties</h3>
+<p style="margin: 0 0 12px; font-size: 16px">Pour une vente à distance, l'acheteur particulier dispose de 14 jours à compter de la réception pour se rétracter, sans donner de motif. Les bouteilles doivent être non ouvertes, dans leur emballage d'origine. Frais de retour : à la charge de l'acheteur. Remboursement sous 14 jours après réception du retour.</p>
+<p style="margin: 0; font-size: 16px">Le château reste tenu de la garantie légale de conformité et de la garantie des vices cachés. Un vin bouchonné ou défectueux est remplacé ou remboursé.</p>
+</div>
+
+<div style="flex: 1 1 340px; min-width: 0; box-sizing: border-box; background: #FFFDF8; border: 1px solid #E4D5B0; border-radius: 3px; padding: 28px">
+<h3 style="margin: 0 0 12px; font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 600; font-size: 26px; line-height: 1.2">Données personnelles</h3>
+<p style="margin: 0 0 12px; font-size: 16px">Ce site ne collecte aucune donnée en ligne. Les coordonnées communiquées par téléphone ou par e-mail servent uniquement à traiter la commande, la livraison et la relation client. Elles ne sont ni vendues ni cédées.</p>
+<p style="margin: 0; font-size: 16px">Conformément au RGPD, chacun peut demander l'accès, la correction ou la suppression de ses données en écrivant à chateau.razat@orange.fr.</p>
+</div>
+
+<div style="flex: 1 1 340px; min-width: 0; box-sizing: border-box; background: #FFFDF8; border: 1px solid #E4D5B0; border-radius: 3px; padding: 28px">
+<h3 style="margin: 0 0 12px; font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 600; font-size: 26px; line-height: 1.2">Litiges et médiation</h3>
+<p style="margin: 0 0 12px; font-size: 16px">En cas de désaccord, contactez d'abord le château pour trouver une solution.</p>
+<p style="margin: 0; font-size: 16px">Les présentes conditions sont soumises au droit français. Photos et textes du site : © Château de Razat, toute reproduction est interdite sans accord.</p>
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" style="background: #FFFDF8">
+<div style="max-width: 1120px; margin: 0 auto; padding: 72px 32px; box-sizing: border-box; display: flex; flex-wrap: wrap; gap: 40px 64px">
+<div style="flex: 1 1 320px; min-width: 0">
+<h2 style="margin: 0 0 12px; font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 600; font-size: 42px; line-height: 1.1; letter-spacing: -0.015em; text-wrap: balance">Une question, une commande ?</h2>
+<div aria-hidden="true" style="width: 56px; height: 1px; background: #B8963E; margin: 6px 0 22px"></div>
+<p style="margin: 0; max-width: 440px; color: #6B5A56">Écrivez ou appelez le château, la réponse vient directement de la famille Reygade.</p>
+</div>
+<div style="flex: 1 1 320px; min-width: 0; display: flex; flex-direction: column; gap: 16px">
+<div>
+<div style="font-size: 13px; font-weight: 600; color: #6B5A56">Email</div>
+<div>chateau.razat@orange.fr</div>
+</div>
+<div>
+<div style="font-size: 13px; font-weight: 600; color: #6B5A56">Téléphone</div>
+<div>Julien Reygade : 06 38 66 58 17<br>Bertrand Reygade : 06 08 26 72 29</div>
+</div>
+<div>
+<div style="font-size: 13px; font-weight: 600; color: #6B5A56">Adresse</div>
+<div>Château de Razat, 15 Lieu-dit Razat, 33660 Puynormand</div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- PIED DE PAGE -->
+<footer style="max-width: 1120px; margin: 0 auto; padding: 32px; box-sizing: border-box; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px 24px; font-size: 14px; color: #6B5A56">
+<div>© Château de Razat · <a href="#mentions" style="color: #6B5A56">Mentions légales</a> · <a href="#mentions" style="color: #6B5A56">Conditions générales de vente</a></div>
+<div>L'abus d'alcool est dangereux pour la santé, à consommer avec modération.</div>
+</footer>
+
+</div>
+
+</body>
+</html>
